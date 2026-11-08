@@ -2,6 +2,7 @@ node_modules/
 dist/
 .env
 data/*.db
+server/data/
 *.db-journal
 *.db-shm
 *.db-wal
