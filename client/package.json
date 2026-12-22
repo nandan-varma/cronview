@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "cron-parser": "^4.9.0",
+    "cron-parser": "^5.10.1",
     "date-fns": "^4.4.0",
     "lucide-react": "^1.93.0",
     "react": "^19.3.1",
